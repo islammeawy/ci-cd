@@ -1,0 +1,11 @@
+stages :
+  - test
+
+test_job:
+  stage: test
+  image: python:3.8
+
+  script:
+    - pip install pytest
+    - pytest test_app.py
+    
