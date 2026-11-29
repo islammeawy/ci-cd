@@ -1,5 +1,14 @@
 stages :
+  - build
   - test
+build_job:
+  stage: build
+  image: python:3.8
+
+  script:
+    - echo "Building the application..."
+    - python -m py_compile app.py
+    - echo "Build completed."
 
 test_job:
   stage: test
@@ -8,4 +17,3 @@ test_job:
   script:
     - pip install pytest
     - pytest test_app.py
-    

@@ -1,4 +1,8 @@
-def add(a, b):
-    return a + b
-
-print(add(5, 3))  # Output: 8
+class Calculator:
+    def add(self, a, b):
+        return a + b
+    def subtract(self, a, b):
+        return a - b
+    def multiply(self, a, b):
+        return a * b
+  
